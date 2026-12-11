@@ -1,0 +1,2 @@
+D:\aplicatii\D-ale mele\Helix Jump\Helix Jump\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+D:\aplicatii\D-ale mele\Helix Jump\Helix Jump\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

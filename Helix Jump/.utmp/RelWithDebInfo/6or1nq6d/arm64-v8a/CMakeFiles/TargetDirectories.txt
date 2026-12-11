@@ -1,0 +1,5 @@
+D:/aplicatii/D-ale mele/Helix Jump/Helix Jump/.utmp/RelWithDebInfo/6or1nq6d/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/aplicatii/D-ale mele/Helix Jump/Helix Jump/.utmp/RelWithDebInfo/6or1nq6d/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/aplicatii/D-ale mele/Helix Jump/Helix Jump/.utmp/RelWithDebInfo/6or1nq6d/arm64-v8a/GameActivity/CMakeFiles/game.dir
+D:/aplicatii/D-ale mele/Helix Jump/Helix Jump/.utmp/RelWithDebInfo/6or1nq6d/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+D:/aplicatii/D-ale mele/Helix Jump/Helix Jump/.utmp/RelWithDebInfo/6or1nq6d/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

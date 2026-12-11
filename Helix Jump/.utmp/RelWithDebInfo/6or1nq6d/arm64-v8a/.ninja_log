@@ -1,0 +1,10 @@
+# ninja log v5
+51	3480	8129000212032916	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	b9fe2bff766201c9
+79	3521	8129000212338284	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	3543704c10eca2b0
+125	3529	8129000212532503	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	b44573b518fa6af3
+1	3536	8129000212399418	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	d0d6151f60abcb5e
+26	3784	8129000215017984	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	dc2a7620cd66ce80
+108	3865	8129000215982143	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	34f695d916691cc2
+65	4064	8129000218003059	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	8ebf59cb3551f41d
+14	4163	8129000218947966	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	8d3973ac0a69b769
+4167	4363	8129000221018734	D:/aplicatii/D-ale mele/Helix Jump/Helix Jump/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6or1nq6d/obj/arm64-v8a/libgame.so	73bb8a2022da3066
